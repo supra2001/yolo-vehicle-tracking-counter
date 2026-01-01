@@ -8,10 +8,10 @@ from ultralytics.solutions.solutions import BaseSolution, SolutionAnnotator, Sol
 from ultralytics.utils.plotting import colors
 from langchain_core.messages import HumanMessage
 from langchain_google_genai import ChatGoogleGenerativeAI
+from dotenv import load_dotenv
 
 # Set up Google API Key
-GOOGLE_API_KEY = ""
-os.environ["GOOGLE_API_KEY"] = GOOGLE_API_KEY  
+load_dotenv()
 
 class ObjectCounter(BaseSolution):
     def __init__(self, **kwargs):
